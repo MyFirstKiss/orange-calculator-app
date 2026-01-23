@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "คำนวณราคาส้ม",
+    "slug": "orange-calculator-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#ff6b35",
+    "primaryColor": "#ff6b35",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ff6b35"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.orangecalculator.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "แอปต้องการใช้กล้องเพื่อสแกน QR code",
+        "NSPhotoLibraryUsageDescription": "แอปต้องการเข้าถึงรูปภาพ"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ff6b35"
+      },
+      "package": "com.orangecalculator.app",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [],
+    "extra": {
+      "apiUrl": "http://192.168.1.150:8000"
+    }
+  }
+}
